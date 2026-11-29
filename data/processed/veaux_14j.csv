@@ -1181,3 +1181,15 @@ annee,semaine,mois,date_debut,date_fin,categorie,sexe,poids,prix,variation,unite
 2026,46,,2026-11-09,2026-11-15,Engraissement laitier (assez bonne conformation),Mâle,45 A 50 kg,93,-2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S46.csv
 2026,46,,2026-11-09,2026-11-15,Engraissement laitier (assez bonne conformation),Mâle,50 A 60 kg,128,-2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S46.csv
 2026,46,,2026-11-09,2026-11-15,"Prix moyen pondéré (0,3 élevage + 0,7 engraissement)",Mâle,,162,-2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S46.csv
+2026,47,,2026-11-16,2026-11-22,Élevage supérieur,Mâle,,325,18,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Élevage supérieur,Femelle,,273,20,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Engraissement laitier (assez bonne conformation),Mâle,< 45 kg,48,10,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Engraissement laitier (assez bonne conformation),Mâle,45 A 50 kg,109,16,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Engraissement laitier (assez bonne conformation),Mâle,50 A 60 kg,140,12,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,"Prix moyen pondéré (0,3 élevage + 0,7 engraissement)",Mâle,,178,16,EUR/tête,COT-VRO-veaux14j_synthese-A26-S47.csv
+2026,48,,2026-11-23,2026-11-29,Élevage supérieur,Mâle,,321,-4,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Élevage supérieur,Femelle,,273,0,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Engraissement laitier (assez bonne conformation),Mâle,< 45 kg,56,8,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Engraissement laitier (assez bonne conformation),Mâle,45 A 50 kg,111,2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Engraissement laitier (assez bonne conformation),Mâle,50 A 60 kg,142,2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,"Prix moyen pondéré (0,3 élevage + 0,7 engraissement)",Mâle,,178,0,EUR/tête,COT-VRO-veaux14j_synthese-A26-S48.csv

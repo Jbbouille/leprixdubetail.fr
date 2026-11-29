@@ -41486,3 +41486,325 @@ annee,semaine,mois,date_debut,date_fin,type_racial,sexe,conformation,poids,march
 2026,46,,2026-11-09,2026-11-15,Laitier,Mâle,,40 a 45 kg,LEZA,EUR/tête,30,,COT-VRO-veaux14j_marches-A26-S46.csv
 2026,46,,2026-11-09,2026-11-15,Laitier,Mâle,,40 a 45 kg,MOYENNE NATIONALE,EUR/tête,38.25,-1.57,COT-VRO-veaux14j_marches-A26-S46.csv
 2026,46,,2026-11-09,2026-11-15,Laitier,Mâle,,< 40 kg,LAMB,EUR/tête,51,,COT-VRO-veaux14j_marches-A26-S46.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,U,,AGEN,EUR/tête,705,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,U,,CHAB,EUR/tête,750,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,U,,LEZA,EUR/tête,630,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,U,,MOYENNE NATIONALE,EUR/tête,659.58,6.23,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,R,,AGEN,EUR/tête,505,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,R,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,R,,LEZA,EUR/tête,380,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Mâle,R,,MOYENNE NATIONALE,EUR/tête,425.57,-8.88,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,U,,AGEN,EUR/tête,630,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,U,,CHAB,EUR/tête,650,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,U,,LEZA,EUR/tête,500,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,U,,MOYENNE NATIONALE,EUR/tête,548.34,2.97,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,R,,AGEN,EUR/tête,430,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,R,,CHAB,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,R,,LEZA,EUR/tête,330,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Limousins,Femelle,R,,MOYENNE NATIONALE,EUR/tête,367.87,-9.96,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,U,,CHAB,EUR/tête,600,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,U,,LEZA,EUR/tête,460,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,U,,MOYENNE NATIONALE,EUR/tête,512.7,0,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,R,,CHAB,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,R,,LEZA,EUR/tête,290,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Mâle,R,,MOYENNE NATIONALE,EUR/tête,331.4,-26.35,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,U,,LEZA,EUR/tête,360,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,U,,MOYENNE NATIONALE,EUR/tête,427.26,3.54,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Charolais,Femelle,R,,MOYENNE NATIONALE,EUR/tête,285.4,10.62,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,U,,CHAB,EUR/tête,600,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,U,,CHAG,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,U,,LEZA,EUR/tête,460,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,U,,MOYENNE NATIONALE,EUR/tête,505.28,23.03,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,R,,CHAB,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,R,,CHAG,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,R,,LEZA,EUR/tête,290,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,R,,MOYENNE NATIONALE,EUR/tête,329.55,7.64,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,O,,CHAB,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,O,,CHAG,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Mâle,O,,MOYENNE NATIONALE,EUR/tête,250,41.25,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,U,,CHAG,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,U,,LEZA,EUR/tête,360,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,U,,MOYENNE NATIONALE,EUR/tête,444.7,46.11,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,R,,MOYENNE NATIONALE,EUR/tête,294.71,18.36,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Viande,Femelle,O,,MOYENNE NATIONALE,EUR/tête,200,25,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,U,,AGEN,EUR/tête,515,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,U,,CHAG,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,U,,LEZA,EUR/tête,420,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,U,,MOYENNE NATIONALE,EUR/tête,481.4,31.1,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,R,,AGEN,EUR/tête,340,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,R,,CHAG,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,R,,LEZA,EUR/tête,280,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,R,,MOYENNE NATIONALE,EUR/tête,314.46,8.52,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,O,,AGEN,EUR/tête,240,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Mâle,O,,MOYENNE NATIONALE,EUR/tête,177.19,9.82,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,U,,AGEN,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,U,,CHAB,EUR/tête,480,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,U,,CHAG,EUR/tête,480,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,U,,LEZA,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,U,,MOYENNE NATIONALE,EUR/tête,428,52.82,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,R,,AGEN,EUR/tête,295,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,R,,CHAB,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,R,,LEZA,EUR/tête,260,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,R,,MOYENNE NATIONALE,EUR/tête,284.49,20.52,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,O,,AGEN,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,O,,CHAB,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,O,,CHAG,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Mixte,Femelle,O,,MOYENNE NATIONALE,EUR/tête,155.55,12.05,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,AGEN,EUR/tête,330,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,ARMO,EUR/tête,529,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,CHAB,EUR/tête,320,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,LAMB,EUR/tête,543,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,R,,MOYENNE NATIONALE,EUR/tête,340.12,28.43,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,AGEN,EUR/tête,220,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,ARMO,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,LAMB,EUR/tête,314,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,LEZA,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,O,,MOYENNE NATIONALE,EUR/tête,210.9,16.03,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,P,,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,P,,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,P,,LAMB,EUR/tête,152,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Mâle,P,,MOYENNE NATIONALE,EUR/tête,130.54,32.6,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,AGEN,EUR/tête,260,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,ARMO,EUR/tête,430,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,CHAB,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,CHAG,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,LAMB,EUR/tête,436,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,LEZA,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,R,,MOYENNE NATIONALE,EUR/tête,272.88,16.04,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,AGEN,EUR/tête,205,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,ARMO,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,CHAB,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,CHAG,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,LAMB,EUR/tête,363,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,O,,MOYENNE NATIONALE,EUR/tête,190.78,31.37,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,P,,CHAB,EUR/tête,80,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,P,,CHAG,EUR/tête,80,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,P,,LAMB,EUR/tête,242,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Croise Laitier,Femelle,P,,MOYENNE NATIONALE,EUR/tête,125.15,60.17,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Montbeliards,Mâle,,55 a 60 kg,LEZA,EUR/tête,320,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Montbeliards,Mâle,,50 a 55 kg,LEZA,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Montbeliards,Mâle,,45 a 50 kg,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,55 a 60 kg,CHAB,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,55 a 60 kg,CHAG,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,55 a 60 kg,LEZA,EUR/tête,220,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,55 a 60 kg,MOYENNE NATIONALE,EUR/tête,208.11,2.97,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,50 a 55 kg,CHAB,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,50 a 55 kg,CHAG,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,50 a 55 kg,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,50 a 55 kg,MOYENNE NATIONALE,EUR/tête,149.91,15.86,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,45 a 50 kg,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,45 a 50 kg,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,45 a 50 kg,LEZA,EUR/tête,90,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,45 a 50 kg,MOYENNE NATIONALE,EUR/tête,101.89,17.84,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,< 45 kg,CHAB,EUR/tête,50,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,< 45 kg,CHAG,EUR/tête,50,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Normands,Mâle,,< 45 kg,MOYENNE NATIONALE,EUR/tête,50,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,AGEN,EUR/tête,170,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,ARMO,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,CHAB,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,LAMB,EUR/tête,216,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,LEZA,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,> 55 kg,MOYENNE NATIONALE,EUR/tête,166.84,1.63,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,AGEN,EUR/tête,125,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,ARMO,EUR/tête,175,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,CHAB,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,CHAG,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,LAMB,EUR/tête,185,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,LEZA,EUR/tête,115,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,50 a 55 kg,MOYENNE NATIONALE,EUR/tête,140.45,12.62,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,ARMO,EUR/tête,130,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,LAMB,EUR/tête,156,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,LEZA,EUR/tête,90,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,45 a 50 kg,MOYENNE NATIONALE,EUR/tête,109.22,16.32,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,40 a 45 kg,CHAB,EUR/tête,75,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,40 a 45 kg,CHAG,EUR/tête,75,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,40 a 45 kg,LEZA,EUR/tête,30,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,40 a 45 kg,MOYENNE NATIONALE,EUR/tête,47.66,9.41,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,< 40 kg,CHAB,EUR/tête,30,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,< 40 kg,CHAG,EUR/tête,20,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,< 40 kg,LAMB,EUR/tête,81,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,47,,2026-11-16,2026-11-22,Laitier,Mâle,,< 40 kg,MOYENNE NATIONALE,EUR/tête,36.09,,COT-VRO-veaux14j_marches-A26-S47.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,U,,AGEN,EUR/tête,705,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,U,,CHAB,EUR/tête,750,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,U,,LEZA,EUR/tête,630,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,U,,MOYENNE NATIONALE,EUR/tête,659.58,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,R,,AGEN,EUR/tête,505,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,R,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,R,,LEZA,EUR/tête,380,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Mâle,R,,MOYENNE NATIONALE,EUR/tête,425.57,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,U,,AGEN,EUR/tête,630,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,U,,CHAB,EUR/tête,650,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,U,,LEZA,EUR/tête,500,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,U,,MOYENNE NATIONALE,EUR/tête,548.34,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,R,,AGEN,EUR/tête,430,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,R,,CHAB,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,R,,LEZA,EUR/tête,330,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Limousins,Femelle,R,,MOYENNE NATIONALE,EUR/tête,367.87,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,U,,CHAB,EUR/tête,600,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,U,,LEZA,EUR/tête,460,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,U,,MOYENNE NATIONALE,EUR/tête,512.7,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,R,,CHAB,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,R,,LEZA,EUR/tête,290,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Mâle,R,,MOYENNE NATIONALE,EUR/tête,331.4,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,U,,LEZA,EUR/tête,360,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,U,,MOYENNE NATIONALE,EUR/tête,427.26,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Charolais,Femelle,R,,MOYENNE NATIONALE,EUR/tête,285.4,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,U,,CHAB,EUR/tête,600,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,U,,CHAG,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,U,,LEZA,EUR/tête,460,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,U,,MOYENNE NATIONALE,EUR/tête,505.28,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,R,,CHAB,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,R,,CHAG,EUR/tête,400,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,R,,LEZA,EUR/tête,290,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,R,,MOYENNE NATIONALE,EUR/tête,329.55,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,O,,CHAB,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,O,,CHAG,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Mâle,O,,MOYENNE NATIONALE,EUR/tête,250,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,U,,CHAG,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,U,,LEZA,EUR/tête,360,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,U,,MOYENNE NATIONALE,EUR/tête,444.7,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,R,,MOYENNE NATIONALE,EUR/tête,294.71,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Viande,Femelle,O,,MOYENNE NATIONALE,EUR/tête,200,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,U,,AGEN,EUR/tête,515,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,U,,CHAB,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,U,,CHAG,EUR/tête,550,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,U,,LEZA,EUR/tête,420,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,U,,MOYENNE NATIONALE,EUR/tête,481.4,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,R,,AGEN,EUR/tête,340,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,R,,CHAB,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,R,,CHAG,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,R,,LEZA,EUR/tête,280,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,R,,MOYENNE NATIONALE,EUR/tête,314.46,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,O,,AGEN,EUR/tête,240,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Mâle,O,,MOYENNE NATIONALE,EUR/tête,177.19,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,U,,AGEN,EUR/tête,450,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,U,,CHAB,EUR/tête,480,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,U,,CHAG,EUR/tête,480,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,U,,LEZA,EUR/tête,350,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,U,,MOYENNE NATIONALE,EUR/tête,428,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,R,,AGEN,EUR/tête,295,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,R,,CHAB,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,R,,LEZA,EUR/tête,260,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,R,,MOYENNE NATIONALE,EUR/tête,284.49,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,O,,AGEN,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,O,,CHAB,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,O,,CHAG,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Mixte,Femelle,O,,MOYENNE NATIONALE,EUR/tête,155.55,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,AGEN,EUR/tête,330,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,ARMO,EUR/tête,549,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,CHAB,EUR/tête,320,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,CHAG,EUR/tête,300,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,LAMB,EUR/tête,459,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,LEZA,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,R,,MOYENNE NATIONALE,EUR/tête,330.77,-9.35,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,AGEN,EUR/tête,220,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,ARMO,EUR/tête,320,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,CHAB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,CHAG,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,LAMB,EUR/tête,305,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,LEZA,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,O,,MOYENNE NATIONALE,EUR/tête,211.75,0.85,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,P,,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,P,,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,P,,LAMB,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Mâle,P,,MOYENNE NATIONALE,EUR/tête,146.34,15.8,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,AGEN,EUR/tête,260,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,ARMO,EUR/tête,490,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,CHAB,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,CHAG,EUR/tête,250,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,LAMB,EUR/tête,448,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,LEZA,EUR/tête,200,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,R,,MOYENNE NATIONALE,EUR/tête,280.57,7.69,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,AGEN,EUR/tête,205,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,ARMO,EUR/tête,270,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,CHAB,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,CHAG,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,LAMB,EUR/tête,268,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,O,,MOYENNE NATIONALE,EUR/tête,180.68,-10.1,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,P,,CHAB,EUR/tête,80,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,P,,CHAG,EUR/tête,80,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Croise Laitier,Femelle,P,,MOYENNE NATIONALE,EUR/tête,80,-45.15,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Montbeliards,Mâle,,55 a 60 kg,LEZA,EUR/tête,320,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Montbeliards,Mâle,,50 a 55 kg,LEZA,EUR/tête,230,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Montbeliards,Mâle,,45 a 50 kg,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,55 a 60 kg,CHAB,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,55 a 60 kg,CHAG,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,55 a 60 kg,LEZA,EUR/tête,220,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,55 a 60 kg,MOYENNE NATIONALE,EUR/tête,208.11,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,50 a 55 kg,CHAB,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,50 a 55 kg,CHAG,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,50 a 55 kg,LEZA,EUR/tête,140,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,50 a 55 kg,MOYENNE NATIONALE,EUR/tête,149.91,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,45 a 50 kg,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,45 a 50 kg,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,45 a 50 kg,LEZA,EUR/tête,90,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,45 a 50 kg,MOYENNE NATIONALE,EUR/tête,101.89,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,< 45 kg,CHAB,EUR/tête,50,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,< 45 kg,CHAG,EUR/tête,50,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Normands,Mâle,,< 45 kg,MOYENNE NATIONALE,EUR/tête,50,0,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,AGEN,EUR/tête,170,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,ARMO,EUR/tête,220,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,CHAB,EUR/tête,190,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,LAMB,EUR/tête,235,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,LEZA,EUR/tête,150,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,> 55 kg,MOYENNE NATIONALE,EUR/tête,171.07,4.23,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,AGEN,EUR/tête,125,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,ARMO,EUR/tête,195,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,CHAB,EUR/tête,165,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,CHAG,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,LAMB,EUR/tête,188,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,LEZA,EUR/tête,115,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,50 a 55 kg,MOYENNE NATIONALE,EUR/tête,141.93,1.48,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,ARMO,EUR/tête,160,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,CHAB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,CHAG,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,LAMB,EUR/tête,155,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,LEZA,EUR/tête,90,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,45 a 50 kg,MOYENNE NATIONALE,EUR/tête,110.94,1.72,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,40 a 45 kg,CHAB,EUR/tête,75,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,40 a 45 kg,CHAG,EUR/tête,75,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,40 a 45 kg,LAMB,EUR/tête,120,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,40 a 45 kg,LEZA,EUR/tête,30,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,40 a 45 kg,MOYENNE NATIONALE,EUR/tête,55.8,8.14,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,< 40 kg,CHAB,EUR/tête,30,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,< 40 kg,CHAG,EUR/tête,20,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,< 40 kg,LAMB,EUR/tête,78,,COT-VRO-veaux14j_marches-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,Laitier,Mâle,,< 40 kg,MOYENNE NATIONALE,EUR/tête,35.36,-0.73,COT-VRO-veaux14j_marches-A26-S48.csv

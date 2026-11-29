@@ -235,3 +235,4 @@ COT-VIA-cotations_csv-A26-S43.zip
 COT-VIA-cotations_csv-A26-S44.zip
 COT-VIA-cotations_csv-A26-S45.zip
 COT-VIA-cotations_csv-A26-S46.zip
+COT-VIA-cotations_csv-A26-S47.zip
