@@ -5,8 +5,7 @@ Cotations hebdomadaires des viandes publiées par FranceAgriMer (RNM) sur
 
 ## Fonctionnement
 
-L'action GitHub [`donnees-franceagrimer.yml`](.github/workflows/donnees-franceagrimer.yml)
-tourne chaque samedi matin (et à la demande, via *Run workflow*) :
+Chaque semaine, la collecte enchaîne :
 
 1. `scripts/fetch.py` liste les fichiers publiés dans les 11 rubriques « cotations en format csv »
    et télécharge ceux qui manquent dans `data/raw/` (via les ZIP hebdomadaires, puis fichier par fichier).
@@ -15,7 +14,7 @@ tourne chaque samedi matin (et à la demande, via *Run workflow*) :
    [agridata](https://agridata.ec.europa.eu) de la Commission européenne (bovins, porc,
    ovins, animaux vifs) pour la France, huit voisins et la moyenne UE, et écrit
    `data/processed/europe/prix-<année>.csv` (historique depuis 1991) et `europe.json`.
-4. S'il y a du nouveau, le résultat est commité.
+4. S'il y a du nouveau, le résultat est commité et poussé sur GitHub, ce qui déclenche la publication du site.
 
 En local :
 

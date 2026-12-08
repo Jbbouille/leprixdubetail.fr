@@ -1,10 +1,8 @@
 name: Données FranceAgriMer
 
 on:
-  schedule:
-    # Chaque samedi à 6h UTC : FranceAgriMer publie les cotations de la semaine
-    # écoulée entre le jeudi et le vendredi.
-    - cron: "0 6 * * 6"
+  # Plus d'exécution planifiée : depuis novembre 2026, Visionet refuse les serveurs de
+  # GitHub. Ce workflow reste lançable à la main, au cas où l'accès serait rétabli.
   workflow_dispatch:
 
 permissions:
