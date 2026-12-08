@@ -200,6 +200,8 @@ veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,
 veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,2026,45,,2026-11-02,2026-11-08,7.97,0.09,€/kg carcasse
 veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,2026,46,,2026-11-09,2026-11-15,8.06,0.09,€/kg carcasse
 veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,2026,47,,2026-11-16,2026-11-22,8.12,0.06,€/kg carcasse
+veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,2026,48,,2026-11-23,2026-11-29,8.18,0.06,€/kg carcasse
+veau_boucherie,Veau de boucherie — prix moyen pondéré entrée abattoir,Veau,2026,49,,2026-11-30,2026-12-06,8.19,0.01,€/kg carcasse
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2023,1,,2023-01-02,2023-01-08,111,,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2023,2,,2023-01-09,2023-01-15,119,8,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2023,3,,2023-01-16,2023-01-22,120,1,€/tête
@@ -399,6 +401,7 @@ veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,202
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,46,,2026-11-09,2026-11-15,162,-2,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,47,,2026-11-16,2026-11-22,178,16,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,48,,2026-11-23,2026-11-29,178,0,€/tête
+veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,49,,2026-11-30,2026-12-06,176,-2,€/tête
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,1,,2023-01-02,2023-01-08,5.17,0.01,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,2,,2023-01-09,2023-01-15,5.17,0,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,3,,2023-01-16,2023-01-22,5.17,0,€/kg net
@@ -601,6 +604,8 @@ gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,44,
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,45,,2026-11-02,2026-11-08,6.39,-0.06,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,46,,2026-11-09,2026-11-15,6.36,-0.03,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,47,,2026-11-16,2026-11-22,6.32,-0.04,€/kg net
+gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,48,,2026-11-23,2026-11-29,6.27,-0.05,€/kg net
+gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2026,49,,2026-11-30,2026-12-06,6.25,-0.02,€/kg net
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2023,,5,2023-05-01,2023-05-31,5.89,-0.01,€/kg net
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2023,,6,2023-06-01,2023-06-30,5.88,-0.01,€/kg net
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2023,,7,2023-07-01,2023-07-31,5.89,0.01,€/kg net
@@ -886,6 +891,8 @@ agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,44,,2026-10-
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,45,,2026-11-02,2026-11-08,9.45,0.14,€/kg carcasse
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,46,,2026-11-09,2026-11-15,9.77,0.32,€/kg carcasse
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,47,,2026-11-16,2026-11-22,9.9,0.13,€/kg carcasse
+agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,48,,2026-11-23,2026-11-29,10.06,0.16,€/kg carcasse
+agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2026,49,,2026-11-30,2026-12-06,10.14,0.08,€/kg carcasse
 porc,Porc charcutier — référence nationale classe E,Porc,2023,1,,2022-12-30,2023-01-05,1.95,0.01,€/kg carcasse
 porc,Porc charcutier — référence nationale classe E,Porc,2023,2,,2023-01-06,2023-01-12,1.98,0.03,€/kg carcasse
 porc,Porc charcutier — référence nationale classe E,Porc,2023,3,,2023-01-13,2023-01-19,2.01,0.03,€/kg carcasse
@@ -1087,6 +1094,8 @@ porc,Porc charcutier — référence nationale classe E,Porc,2026,44,,2026-10-23
 porc,Porc charcutier — référence nationale classe E,Porc,2026,45,,2026-10-30,2026-11-05,1.68,-0.05,€/kg carcasse
 porc,Porc charcutier — référence nationale classe E,Porc,2026,46,,2026-11-06,2026-11-12,1.62,-0.06,€/kg carcasse
 porc,Porc charcutier — référence nationale classe E,Porc,2026,47,,2026-11-13,2026-11-19,1.56,-0.06,€/kg carcasse
+porc,Porc charcutier — référence nationale classe E,Porc,2026,48,,2026-11-20,2026-11-26,1.56,0,€/kg carcasse
+porc,Porc charcutier — référence nationale classe E,Porc,2026,49,,2026-11-27,2026-12-03,1.55,-0.01,€/kg carcasse
 chevreau,Chevreau vif 8 à 11 kg — prix moyen,Chevreau,2023,1,,2023-01-02,2023-01-08,3.76,,€/kg vif
 chevreau,Chevreau vif 8 à 11 kg — prix moyen,Chevreau,2023,2,,2023-01-09,2023-01-15,3.8,0.04,€/kg vif
 chevreau,Chevreau vif 8 à 11 kg — prix moyen,Chevreau,2023,3,,2023-01-16,2023-01-22,3.8,0,€/kg vif

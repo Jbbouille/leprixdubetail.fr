@@ -283,3 +283,5 @@ annee,semaine,mois,date_debut,date_fin,prix,variation,qualite,unite,source
 2026,45,,2026-11-02,2026-11-08,6.39,-0.06,Standard,EUR/kg net,COT-VRO-GBST_nationale-A26-S45.csv
 2026,46,,2026-11-09,2026-11-15,6.36,-0.03,Standard,EUR/kg net,COT-VRO-GBST_nationale-A26-S46.csv
 2026,47,,2026-11-16,2026-11-22,6.32,-0.04,Standard,EUR/kg net,COT-VRO-GBST_nationale-A26-S47.csv
+2026,48,,2026-11-23,2026-11-29,6.27,-0.05,Standard,EUR/kg net,COT-VRO-GBST_nationale-A26-S48.csv
+2026,49,,2026-11-30,2026-12-06,6.25,-0.02,Standard,EUR/kg net,COT-VRO-GBST_nationale-A26-S49.csv

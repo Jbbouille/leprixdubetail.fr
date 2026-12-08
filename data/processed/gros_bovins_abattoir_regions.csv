@@ -16773,3 +16773,169 @@ annee,semaine,mois,date_debut,date_fin,region,categorie,type,classe,unite,prix,v
 2026,47,,2026-11-16,2026-11-22,GRAND-OUEST,Vaches,Lait,P+,EUR/kg net,4.81,-0.09,COT-VRO-GBST_regionale-A26-S47.csv
 2026,47,,2026-11-16,2026-11-22,GRAND-OUEST,Vaches,Lait,P=,EUR/kg net,4.77,-0.09,COT-VRO-GBST_regionale-A26-S47.csv
 2026,47,,2026-11-16,2026-11-22,GRAND-OUEST,Vaches,Lait,P-,EUR/kg net,4.59,,COT-VRO-GBST_regionale-A26-S47.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.52,0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U=,EUR/kg net,6.93,0.04,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.47,0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U-,EUR/kg net,6.84,0.04,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.14,,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.42,0.04,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,6.97,-0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.83,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Génisses,Viande +350Kg,R+,EUR/kg net,7.12,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R=,EUR/kg net,6.29,0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.82,0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.78,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Génisses,Viande +350Kg,R=,EUR/kg net,6.81,,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Lait,O-,EUR/kg net,5.11,-0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Lait,O-,EUR/kg net,4.79,-0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Jeunes bovins 12 à 24 mois,Lait,P+,EUR/kg net,5.07,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Boeufs,Lait,P+,EUR/kg net,4.87,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Lait,P+,EUR/kg net,4.75,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,NORD-EST,Vaches,Lait,P=,EUR/kg net,4.71,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.5,0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.48,0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,6.9,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,6.8,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Génisses,Viande +350Kg,U-,EUR/kg net,7.33,-0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.46,0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,6.82,-0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.79,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Génisses,Viande +350Kg,R+,EUR/kg net,7.08,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.74,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.72,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Génisses,Viande +350Kg,R=,EUR/kg net,6.94,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Mixte,R-,EUR/kg net,5.48,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Mixte,O+,EUR/kg net,5.39,-0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Mixte,O=,EUR/kg net,5.3,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Lait,O-,EUR/kg net,4.75,-0.1,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,CENTRE-EST,Vaches,Lait,P+,EUR/kg net,4.73,-0.1,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.57,-0.01,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.64,0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.53,-0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,7.33,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,7.06,-0.11,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Vaches,Lait,P+,EUR/kg net,4.68,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-SUD,Vaches,Lait,P=,EUR/kg net,4.64,,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U+,EUR/kg net,6.67,0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U+,EUR/kg net,7.01,0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.63,0.01,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U=,EUR/kg net,6.91,0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Taureaux,VML,U=,EUR/kg net,5.6,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U=,EUR/kg net,7.61,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Blonde/Parth. -10 ans +350Kg,U=,EUR/kg net,8.49,-0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Génisses,Viande +350Kg,U=,EUR/kg net,8.05,-0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.62,0.01,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U-,EUR/kg net,6.83,0.01,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.36,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Blonde/Parth. -10 ans +350Kg,U-,EUR/kg net,8.27,0.01,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,6.97,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Limousine -10 ans +350Kg,U-,EUR/kg net,7.85,-0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Génisses,Viande +350Kg,U-,EUR/kg net,7.68,0,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.53,0,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,7.07,-0.05,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.86,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Limousine -10 ans +350Kg,R+,EUR/kg net,7.7,0,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Génisses,Viande +350Kg,R+,EUR/kg net,7.27,0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R=,EUR/kg net,6.42,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Taureaux,VML,R=,EUR/kg net,5.4,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Boeufs,Viande,R=,EUR/kg net,6.69,0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.85,-0.13,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.79,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Génisses,Viande +350Kg,R=,EUR/kg net,6.9,0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R-,EUR/kg net,6.21,-0.12,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Mixte,R-,EUR/kg net,5.92,,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R-,EUR/kg net,6.69,0.02,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Génisses,Viande +350Kg,R-,EUR/kg net,6.47,-0.15,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Boeufs,Mixte,O+,EUR/kg net,5.52,,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Mixte,O+,EUR/kg net,5.49,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,O=,EUR/kg net,5.2,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Boeufs,Mixte,O=,EUR/kg net,5.49,-0.12,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Mixte,O=,EUR/kg net,5.43,-0.07,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Lait,O=,EUR/kg net,4.8,-0.06,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,O-,EUR/kg net,5.18,-0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Lait,O-,EUR/kg net,4.75,-0.1,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,P+,EUR/kg net,5.22,0.03,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Boeufs,Lait,P+,EUR/kg net,4.79,-0.11,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Lait,P+,EUR/kg net,4.72,-0.09,COT-VRO-GBST_regionale-A26-S48.csv
+2026,48,,2026-11-23,2026-11-29,GRAND-OUEST,Vaches,Lait,P=,EUR/kg net,4.69,-0.08,COT-VRO-GBST_regionale-A26-S48.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.56,0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U=,EUR/kg net,6.94,0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.51,0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U-,EUR/kg net,6.89,0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.48,0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,6.92,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.74,-0.09,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Génisses,Viande +350Kg,R+,EUR/kg net,7.05,-0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R=,EUR/kg net,6.36,0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.77,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.72,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Mixte,O=,EUR/kg net,5.19,,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Lait,O-,EUR/kg net,5.11,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Lait,O-,EUR/kg net,4.72,-0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Jeunes bovins 12 à 24 mois,Lait,P+,EUR/kg net,5.07,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Boeufs,Lait,P+,EUR/kg net,4.82,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Lait,P+,EUR/kg net,4.69,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,NORD-EST,Vaches,Lait,P=,EUR/kg net,4.65,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.55,0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Génisses,Viande +350Kg,U=,EUR/kg net,7.85,,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.51,0.03,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,6.88,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,6.8,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Génisses,Viande +350Kg,U-,EUR/kg net,7.33,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.47,0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,6.77,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.73,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Génisses,Viande +350Kg,R+,EUR/kg net,7.07,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.68,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.65,-0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Génisses,Viande +350Kg,R=,EUR/kg net,6.92,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Mixte,R-,EUR/kg net,5.38,-0.1,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Mixte,O+,EUR/kg net,5.35,-0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Mixte,O=,EUR/kg net,5.26,-0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Lait,O-,EUR/kg net,4.7,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,CENTRE-EST,Vaches,Lait,P+,EUR/kg net,4.67,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-SUD,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.61,0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-SUD,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,7.28,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-SUD,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.99,-0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-SUD,Vaches,Lait,P+,EUR/kg net,4.66,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U+,EUR/kg net,6.69,0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U+,EUR/kg net,6.99,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Blonde/Parth. -10 ans +350Kg,U+,EUR/kg net,8.98,,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.66,0.03,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U=,EUR/kg net,6.9,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Taureaux,VML,U=,EUR/kg net,5.6,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U=,EUR/kg net,7.72,0.11,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Blonde/Parth. -10 ans +350Kg,U=,EUR/kg net,8.54,0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Génisses,Viande +350Kg,U=,EUR/kg net,8.2,0.15,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.63,0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U-,EUR/kg net,6.83,0,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.31,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Blonde/Parth. -10 ans +350Kg,U-,EUR/kg net,8.28,0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,6.93,-0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Limousine -10 ans +350Kg,U-,EUR/kg net,7.89,0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Génisses,Viande +350Kg,U-,EUR/kg net,7.62,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.56,0.03,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,7.06,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.85,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Limousine -10 ans +350Kg,R+,EUR/kg net,7.69,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Génisses,Viande +350Kg,R+,EUR/kg net,7.18,-0.09,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R=,EUR/kg net,6.43,0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Taureaux,VML,R=,EUR/kg net,5.44,0.04,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.84,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.77,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Génisses,Viande +350Kg,R=,EUR/kg net,6.85,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R-,EUR/kg net,6.27,0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Mixte,R-,EUR/kg net,5.94,0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Viande hors Bl/Parth. -10 a +350kg,R-,EUR/kg net,6.61,-0.08,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Génisses,Viande +350Kg,R-,EUR/kg net,6.54,0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Mixte,O+,EUR/kg net,5.85,,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Mixte,O+,EUR/kg net,5.47,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,O=,EUR/kg net,5.18,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Boeufs,Mixte,O=,EUR/kg net,5.47,-0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Mixte,O=,EUR/kg net,5.45,0.02,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,O-,EUR/kg net,5.17,-0.01,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Lait,O-,EUR/kg net,4.68,-0.07,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Jeunes bovins 12 à 24 mois,Lait,P+,EUR/kg net,5.17,-0.05,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Lait,P+,EUR/kg net,4.66,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Lait,P=,EUR/kg net,4.63,-0.06,COT-VRO-GBST_regionale-A26-S49.csv
+2026,49,,2026-11-30,2026-12-06,GRAND-OUEST,Vaches,Lait,P-,EUR/kg net,4.36,,COT-VRO-GBST_regionale-A26-S49.csv
