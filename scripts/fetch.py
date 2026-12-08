@@ -19,7 +19,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import quote
 
-import requests
+from reseau import ErreurReseau, Session
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
@@ -56,7 +56,7 @@ def series_key(name: str) -> str:
     return re.sub(r"-A\d+-[SM]\d+.*$", "", name, flags=re.IGNORECASE).lower()
 
 
-def list_files(session: requests.Session, rubrique: str, ext: str) -> list[str]:
+def list_files(session: Session, rubrique: str, ext: str) -> list[str]:
     resp = session.post(
         LIST_URL,
         data={
@@ -74,7 +74,7 @@ def list_files(session: requests.Session, rubrique: str, ext: str) -> list[str]:
     return sorted(set(pattern.findall(resp.content.decode("utf-8", "replace"))))
 
 
-def download(session: requests.Session, rubrique: str, name: str) -> bytes | None:
+def download(session: Session, rubrique: str, name: str) -> bytes | None:
     fileurl = quote(f"{BASE_PATH}/{rubrique}/{name}", safe="")
     resp = session.get(f"{DOC_URL}?fileurl={fileurl}&telechargersanscomptage=oui", timeout=120)
     resp.raise_for_status()
@@ -107,13 +107,13 @@ def zips_recents(semaines: int = 10, mois: int = 3) -> list[str]:
 
 
 def main() -> int:
-    session = requests.Session()
+    session = Session()
     session.headers.update(HEADERS)
     # Ouvrir une session comme le ferait un navigateur (cookie ASP.NET), certaines
     # requêtes étant refusées sans elle
     try:
         session.get(f"{SITE}/Pages/Statistiques.aspx?sousmenu=productions%20animales", timeout=60)
-    except requests.RequestException as exc:
+    except ErreurReseau as exc:
         print(f"[AVERTISSEMENT] session non ouverte : {exc}", file=sys.stderr)
     errors = 0
     new_files = 0
@@ -124,7 +124,7 @@ def main() -> int:
     for rubrique, folder in RUBRIQUES.items():
         try:
             names = list_files(session, rubrique, "csv")
-        except requests.RequestException as exc:
+        except ErreurReseau as exc:
             print(f"[ERREUR] liste {rubrique}: {exc}", file=sys.stderr)
             errors += 1
             continue
@@ -150,7 +150,7 @@ def main() -> int:
     done = set(ZIPS_DONE.read_text(encoding="utf-8").split()) if ZIPS_DONE.exists() else set()
     try:
         zips = [z for z in list_files(session, ZIP_RUBRIQUE, "zip") if z not in done]
-    except requests.RequestException as exc:
+    except ErreurReseau as exc:
         print(f"[ERREUR] liste des ZIP: {exc}", file=sys.stderr)
         zips = []
     # Le listage revient parfois vide (Visionet filtre certaines requêtes) : on complète
@@ -172,7 +172,7 @@ def main() -> int:
                         path.parent.mkdir(parents=True, exist_ok=True)
                         path.write_bytes(zf.read(member))
                         new_files += 1
-        except requests.RequestException as exc:
+        except ErreurReseau as exc:
             print(f"  [ERREUR] {zname}: {exc}", file=sys.stderr)
             errors += 1
             continue
@@ -193,7 +193,7 @@ def main() -> int:
         for name in missing:
             try:
                 content = download(session, rubrique, name)
-            except requests.RequestException as exc:
+            except ErreurReseau as exc:
                 print(f"  [ERREUR] {name}: {exc}", file=sys.stderr)
                 errors += 1
                 continue

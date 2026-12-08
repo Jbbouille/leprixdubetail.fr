@@ -16,10 +16,9 @@ Chaque semaine, la collecte enchaîne :
    `data/processed/europe/prix-<année>.csv` (historique depuis 1991) et `europe.json`.
 4. S'il y a du nouveau, le résultat est commité et poussé sur GitHub, ce qui déclenche la publication du site.
 
-En local :
+En local, avec Python 3.10 ou plus récent (aucune dépendance à installer) :
 
 ```bash
-pip install -r requirements.txt
 python scripts/fetch.py
 python scripts/transform.py
 ```

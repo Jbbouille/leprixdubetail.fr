@@ -21,7 +21,7 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
-import requests
+from reseau import ErreurReseau, Session
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "data" / "processed"
@@ -122,7 +122,7 @@ def lire_csv() -> dict[tuple, dict]:
     return lignes
 
 
-def collecter(session: requests.Session, secteur: str, annees: list[int]) -> list[dict]:
+def collecter(session: Session, secteur: str, annees: list[int]) -> list[dict]:
     resp = session.get(
         f"{API}/{secteur}/prices",
         params={"memberStateCodes": ",".join(PAYS), "years": ",".join(map(str, annees))},
@@ -210,7 +210,7 @@ def ecrire_json(lignes: dict[tuple, dict]) -> dict:
 
 
 def main() -> int:
-    session = requests.Session()
+    session = Session()
     session.headers.update(HEADERS)
     lignes = lire_csv()
     connues = len(lignes)
@@ -231,7 +231,7 @@ def main() -> int:
         annees = sorted({*manquantes, annee - 1, annee})
         try:
             nouvelles = collecter(session, secteur, annees)
-        except (requests.RequestException, ValueError) as exc:
+        except (ErreurReseau, ValueError) as exc:
             print(f"[ERREUR] {secteur}: {exc}", file=sys.stderr)
             erreurs += 1
             continue
