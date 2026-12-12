@@ -5658,6 +5658,14 @@ annee,semaine,mois,date_debut,date_fin,qualite,categorie,conformation,etat_engra
 2026,44,,2026-10-26,2026-11-01,Standard,Autres femelles,R,3,EUR/kg carcasse,7.11,,COT-VRO-GBEA_communautaire-A26-S44.csv
 2026,44,,2026-10-26,2026-11-01,Standard,Autres femelles,R,4,EUR/kg carcasse,6.82,,COT-VRO-GBEA_communautaire-A26-S44.csv
 2026,44,,2026-10-26,2026-11-01,Standard,Autres femelles,O,3,EUR/kg carcasse,6.1,,COT-VRO-GBEA_communautaire-A26-S44.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Males castres,U,3,EUR/kg carcasse,7.98,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Males castres,R,3,EUR/kg carcasse,7.4,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Males castres,O,3,EUR/kg carcasse,6.27,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Femelles ayant deja vele,R,2,EUR/kg carcasse,7.03,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Femelles ayant deja vele,R,3,EUR/kg carcasse,7.33,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Femelles ayant deja vele,O,3,EUR/kg carcasse,6,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Femelles ayant deja vele,P,3,EUR/kg carcasse,5.46,,COT-VRO-GBBI_prix_UE-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Autres femelles,R,3,EUR/kg carcasse,7.37,,COT-VRO-GBBI_prix_UE-A26-M11.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Males non castres de moins de 2 ans,E,2,EUR/kg carcasse,7.35,,COT-VRO-GBEA_communautaire-A26-S45.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Males non castres de moins de 2 ans,U,2,EUR/kg carcasse,6.73,,COT-VRO-GBEA_communautaire-A26-S45.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Males non castres de moins de 2 ans,U,3,EUR/kg carcasse,6.47,,COT-VRO-GBEA_communautaire-A26-S45.csv

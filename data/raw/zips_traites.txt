@@ -189,6 +189,7 @@ COT-VIA-cotations_csv-A26-M07.zip
 COT-VIA-cotations_csv-A26-M08.zip
 COT-VIA-cotations_csv-A26-M09.zip
 COT-VIA-cotations_csv-A26-M10.zip
+COT-VIA-cotations_csv-A26-M11.zip
 COT-VIA-cotations_csv-A26-S01.zip
 COT-VIA-cotations_csv-A26-S02.zip
 COT-VIA-cotations_csv-A26-S03.zip

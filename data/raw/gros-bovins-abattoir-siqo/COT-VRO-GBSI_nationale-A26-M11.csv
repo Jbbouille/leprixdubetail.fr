@@ -1,0 +1,26 @@
+GROS BOVINS SIQO
+COTATIONS NATIONALES MENSUELLES DES GROS BOVINS ENTREE ABATTOIR SIQO* HORS BIO
+EN EURO;(*) : Signe d’Identification de Qualité et d’Origine
+MOIS DE novembre 2026
+
+EN EURO/KG NET, frais de transport inclus
+
+;;Jeunes bovins 12 à 24 mois;Boeufs;Génisses;;Vaches;;;;;
+;;Viande toutes races;Viande;Viande mixte mait;Viande +350kg;Viande tous poids, toutes races;Viande hors Bl/Parth. -10 a +350kg;Blonde d'A et Parth. -10 ans +350Kg;Charolaise -10 ans +350Kg;Limousine -10 ans +350Kg;
+E;Cot;;;;;;;;;
+E;Var;;;;;;;;;
+U+;Cot;;;;;;;8,89;;
+U+;Var;;;;;;;0,02;;
+U=;Cot;6,60;;8,02;8,13;8,18;7,95;8,75;;8,11
+U=;Var;0,04;;0;0;-0,01;-0,11;-0,01;;-0,04
+U-;Cot;;;;7,87;;7,67;8,60;7,21;7,97
+U-;Var;;;;-0,06;;-0,10;-0,04;-0,13;-0,08
+R+;Cot;;;;7,54;;7,44;;7,15;7,85
+R+;Var;;;;-0,10;;-0,08;;-0,12;-0,04
+R=;Cot;;;7,48;;7,43;7,25;;7,10;
+R=;Var;;;-0,13;;-0,10;-0,12;;-0,15;
+R-;Cot;;;;;;;;;
+R-;Var;;;;;;;;;
+
+PMP;Var
+7,80;-0,05

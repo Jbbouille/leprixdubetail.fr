@@ -14631,6 +14631,38 @@ annee,semaine,mois,date_debut,date_fin,qualite,categorie,type,classe,unite,prix,
 2026,44,,2026-10-26,2026-11-01,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,P=,EUR/kg net,5.28,-0.08,COT-VRO-GBST_nationale-A26-S44.csv
 2026,44,,2026-10-26,2026-11-01,Standard,Vaches,Lait,P=,EUR/kg net,5.05,-0.09,COT-VRO-GBST_nationale-A26-S44.csv
 2026,44,,2026-10-26,2026-11-01,Standard,Vaches,Lait,P-,EUR/kg net,4.82,-0.14,COT-VRO-GBST_nationale-A26-S44.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Boeufs,Viande,U,EUR/kg net,8.03,0.1,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Boeufs,Viande,R,EUR/kg net,7.45,-0.07,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Génisses,Viande Mixte Lait,R,EUR/kg net,7.4,0.01,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Génisses,Viande +350Kg,R,EUR/kg net,7.42,-0.03,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,"Viande tous poids, toutes races",R,EUR/kg net,7.4,-0.14,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,Viande hors Bl/Parth. -10 a +350kg,R,EUR/kg net,7.42,-0.14,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,Charolaise -10 ans +350Kg,R,EUR/kg net,7.3,-0.05,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Boeufs,Mixte,O,EUR/kg net,6.06,-0.37,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,"Viande tous poids, toutes races",O,EUR/kg net,6.43,-0.29,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,Mixte,O,EUR/kg net,5.96,-0.33,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,Bio,Vaches,Lait,P,EUR/kg net,5.44,-0.39,COT-VRO-GBBI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Blonde d'A et Parth. -10 ans +350Kg,U+,EUR/kg net,8.89,0.02,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Jeunes bovins 12 à 24 mois,Viande toutes races,U=,EUR/kg net,6.6,0.04,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Génisses,Viande mixte mait,U=,EUR/kg net,8.02,0,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Génisses,Viande +350kg,U=,EUR/kg net,8.13,0,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,"Viande tous poids, toutes races",U=,EUR/kg net,8.18,-0.01,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Viande hors Bl/Parth. -10 a +350kg,U=,EUR/kg net,7.95,-0.11,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Blonde d'A et Parth. -10 ans +350Kg,U=,EUR/kg net,8.75,-0.01,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Limousine -10 ans +350Kg,U=,EUR/kg net,8.11,-0.04,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Génisses,Viande +350kg,U-,EUR/kg net,7.87,-0.06,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.67,-0.1,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Blonde d'A et Parth. -10 ans +350Kg,U-,EUR/kg net,8.6,-0.04,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,7.21,-0.13,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Limousine -10 ans +350Kg,U-,EUR/kg net,7.97,-0.08,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Génisses,Viande +350kg,R+,EUR/kg net,7.54,-0.1,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,7.44,-0.08,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,7.15,-0.12,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Limousine -10 ans +350Kg,R+,EUR/kg net,7.85,-0.04,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Génisses,Viande mixte mait,R=,EUR/kg net,7.48,-0.13,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,"Viande tous poids, toutes races",R=,EUR/kg net,7.43,-0.1,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,7.25,-0.12,COT-VRO-GBSI_nationale-A26-M11.csv
+2026,,11,2026-11-01,2026-11-30,SIQO (hors bio),Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,7.1,-0.15,COT-VRO-GBSI_nationale-A26-M11.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,E,EUR/kg net,7.11,0.13,COT-VRO-GBST_nationale-A26-S45.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U+,EUR/kg net,6.55,0.02,COT-VRO-GBST_nationale-A26-S45.csv
 2026,45,,2026-11-02,2026-11-08,Standard,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U+,EUR/kg net,6.96,-0.03,COT-VRO-GBST_nationale-A26-S45.csv

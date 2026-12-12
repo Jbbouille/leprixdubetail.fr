@@ -1199,3 +1199,9 @@ annee,semaine,mois,date_debut,date_fin,categorie,sexe,poids,prix,variation,unite
 2026,49,,2026-11-30,2026-12-06,Engraissement laitier (assez bonne conformation),Mâle,45 A 50 kg,111,0,EUR/tête,COT-VRO-veaux14j_synthese-A26-S49.csv
 2026,49,,2026-11-30,2026-12-06,Engraissement laitier (assez bonne conformation),Mâle,50 A 60 kg,142,0,EUR/tête,COT-VRO-veaux14j_synthese-A26-S49.csv
 2026,49,,2026-11-30,2026-12-06,"Prix moyen pondéré (0,3 élevage + 0,7 engraissement)",Mâle,,176,-2,EUR/tête,COT-VRO-veaux14j_synthese-A26-S49.csv
+2026,50,,2026-12-07,2026-12-13,Élevage supérieur,Mâle,,283,-32,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Élevage supérieur,Femelle,,225,-37,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Engraissement laitier (assez bonne conformation),Mâle,< 45 kg,47,-9,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Engraissement laitier (assez bonne conformation),Mâle,45 A 50 kg,94,-17,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Engraissement laitier (assez bonne conformation),Mâle,50 A 60 kg,125,-17,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,"Prix moyen pondéré (0,3 élevage + 0,7 engraissement)",Mâle,,156,-20,EUR/tête,COT-VRO-veaux14j_synthese-A26-S50.csv

@@ -402,6 +402,7 @@ veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,202
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,47,,2026-11-16,2026-11-22,178,16,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,48,,2026-11-23,2026-11-29,178,0,€/tête
 veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,49,,2026-11-30,2026-12-06,176,-2,€/tête
+veau_14j,Veau de 14 jours à 4 semaines — prix moyen pondéré mâles,Veau,2026,50,,2026-12-07,2026-12-13,156,-20,€/tête
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,1,,2023-01-02,2023-01-08,5.17,0.01,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,2,,2023-01-09,2023-01-15,5.17,0,€/kg net
 gros_bovins,Gros bovins entrée abattoir — prix moyen pondéré,Bœuf,2023,3,,2023-01-16,2023-01-22,5.17,0,€/kg net
@@ -647,6 +648,7 @@ gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondér�
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2026,,8,2026-08-01,2026-08-31,7.83,-0.05,€/kg net
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2026,,9,2026-09-01,2026-09-30,7.81,-0.02,€/kg net
 gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2026,,10,2026-10-01,2026-10-31,7.85,0.04,€/kg net
+gros_bovins_siqo,"Gros bovins SIQO (Label rouge, AOP…) — prix moyen pondéré",Bœuf,2026,,11,2026-11-01,2026-11-30,7.8,-0.05,€/kg net
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2023,,5,2023-05-01,2023-05-31,5.57,-0.05,€/kg net
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2023,,6,2023-06-01,2023-06-30,5.52,-0.05,€/kg net
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2023,,7,2023-07-01,2023-07-31,5.46,-0.06,€/kg net
@@ -688,6 +690,7 @@ gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2026,,7,2026-07-0
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2026,,8,2026-08-01,2026-08-31,6.97,-0.18,€/kg net
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2026,,9,2026-09-01,2026-09-30,7.06,0.09,€/kg net
 gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2026,,10,2026-10-01,2026-10-31,7.03,-0.03,€/kg net
+gros_bovins_bio,Gros bovins bio — prix moyen pondéré,Bœuf,2026,,11,2026-11-01,2026-11-30,6.84,-0.19,€/kg net
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2023,1,,2023-01-02,2023-01-08,8.43,-0.13,€/kg carcasse
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2023,2,,2023-01-09,2023-01-15,8.28,-0.15,€/kg carcasse
 agneau,Agneau — prix moyen pondéré entrée abattoir,Agneau,2023,3,,2023-01-16,2023-01-22,8.22,-0.06,€/kg carcasse
