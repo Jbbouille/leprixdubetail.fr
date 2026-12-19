@@ -13127,6 +13127,7 @@ liveAnimal,BE,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,BE,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,558.75,EUR/tête
 liveAnimal,BE,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,544.58,EUR/tête
 liveAnimal,BE,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,544.58,EUR/tête
+liveAnimal,BE,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,516.67,EUR/tête
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,185,EUR/tête
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,181.67,EUR/tête
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,175,EUR/tête
@@ -13176,6 +13177,7 @@ liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,161.5,EUR/tête
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,151.5,EUR/tête
 liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,151.5,EUR/tête
+liveAnimal,BE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,144.17,EUR/tête
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,1,2025-12-29,2026-01-04,4.13,EUR/kg
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,4.13,EUR/kg
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,4.43,EUR/kg
@@ -13225,6 +13227,7 @@ liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,3.01,EUR/kg
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,2.75,EUR/kg
 liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,2.75,EUR/kg
+liveAnimal,BE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,2.75,EUR/kg
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,1,2025-12-29,2026-01-04,7.23,EUR/kg
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,7.23,EUR/kg
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,7.23,EUR/kg
@@ -13274,6 +13277,7 @@ liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,7.04,EUR/kg
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,6.79,EUR/kg
 liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,6.79,EUR/kg
+liveAnimal,BE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,6.94,EUR/kg
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,1,2025-12-29,2026-01-04,6.58,EUR/kg
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,6.58,EUR/kg
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,6.58,EUR/kg
@@ -13323,6 +13327,7 @@ liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,5.94,EUR/kg
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,5.59,EUR/kg
 liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,5.59,EUR/kg
+liveAnimal,BE,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,5.78,EUR/kg
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,448.2,EUR/tête
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,447.2,EUR/tête
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,453,EUR/tête
@@ -13372,6 +13377,7 @@ liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,442.5,EUR/tête
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,443.2,EUR/tête
 liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,438.5,EUR/tête
+liveAnimal,DE,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,427.2,EUR/tête
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,291.61,EUR/tête
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,275.05,EUR/tête
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,275.98,EUR/tête
@@ -13421,6 +13427,7 @@ liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,241.03,EUR/tête
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,242.52,EUR/tête
 liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,236.61,EUR/tête
+liveAnimal,DE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,228.11,EUR/tête
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.68,EUR/kg
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.66,EUR/kg
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.79,EUR/kg
@@ -13470,6 +13477,7 @@ liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,5.53,EUR/kg
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,5.53,EUR/kg
 liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,5.45,EUR/kg
+liveAnimal,DE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,5.3,EUR/kg
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,1,2025-12-29,2026-01-04,8.63,EUR/kg
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,8.43,EUR/kg
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,8.86,EUR/kg
@@ -13519,6 +13527,7 @@ liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,10.23,EUR/kg
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,9.81,EUR/kg
 liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,9.8,EUR/kg
+liveAnimal,DE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,9.68,EUR/kg
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,312.37,EUR/tête
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,311.83,EUR/tête
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,301.7,EUR/tête
@@ -13568,6 +13577,7 @@ liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,255.97,EUR/tête
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,252.97,EUR/tête
 liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,252.72,EUR/tête
+liveAnimal,ES,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,249.44,EUR/tête
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,178.9,EUR/tête
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,178.85,EUR/tête
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,165.35,EUR/tête
@@ -13617,6 +13627,7 @@ liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,105.48,EUR/tête
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,103.33,EUR/tête
 liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,103.34,EUR/tête
+liveAnimal,ES,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,101.15,EUR/tête
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.95,EUR/kg
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.95,EUR/kg
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,6,EUR/kg
@@ -13665,6 +13676,7 @@ liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,5.01,EUR/kg
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,5,EUR/kg
 liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,5.01,EUR/kg
+liveAnimal,ES,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.99,EUR/kg
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,416.25,EUR/tête
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,425.01,EUR/tête
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,4,2026-01-19,2026-01-25,421.65,EUR/tête
@@ -13710,9 +13722,10 @@ liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,43,2026-10-19,2
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,44,2026-10-26,2026-11-01,391.7,EUR/tête
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,45,2026-11-02,2026-11-08,401.99,EUR/tête
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2026-11-15,406.11,EUR/tête
-liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,406.33,EUR/tête
+liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,406.2,EUR/tête
 liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,387.03,EUR/tête
-liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,388.98,EUR/tête
+liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,388.79,EUR/tête
+liveAnimal,EU,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,372.28,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,240.72,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,243.58,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,4,2026-01-19,2026-01-25,246.58,EUR/tête
@@ -13758,9 +13771,10 @@ liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,43,2026-10-19
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,44,2026-10-26,2026-11-01,228.83,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,45,2026-11-02,2026-11-08,229.37,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09,2026-11-15,239.69,EUR/tête
-liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,237.06,EUR/tête
+liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,236.77,EUR/tête
 liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,223.47,EUR/tête
-liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,220.79,EUR/tête
+liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,220.59,EUR/tête
+liveAnimal,EU,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,213.5,EUR/tête
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.01,EUR/kg
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.05,EUR/kg
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4,2026-01-19,2026-01-25,5.07,EUR/kg
@@ -13809,6 +13823,7 @@ liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.38,EUR/kg
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.38,EUR/kg
 liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.37,EUR/kg
+liveAnimal,EU,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.3,EUR/kg
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.67,EUR/kg
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.79,EUR/kg
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,4,2026-01-19,2026-01-25,5.78,EUR/kg
@@ -13857,6 +13872,7 @@ liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,5.65,EUR/kg
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,5.51,EUR/kg
 liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,5.51,EUR/kg
+liveAnimal,EU,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,5.51,EUR/kg
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.4,EUR/kg
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.41,EUR/kg
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,4,2026-01-19,2026-01-25,5.51,EUR/kg
@@ -13905,6 +13921,7 @@ liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.52,EUR/kg
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.48,EUR/kg
 liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.44,EUR/kg
+liveAnimal,EU,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.48,EUR/kg
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,368.21,EUR/tête
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,373.49,EUR/tête
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,380.52,EUR/tête
@@ -13954,6 +13971,7 @@ liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,325.3,EUR/tête
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,321.37,EUR/tête
 liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,314.65,EUR/tête
+liveAnimal,FR,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,282.97,EUR/tête
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,174.62,EUR/tête
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,175,EUR/tête
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,177.13,EUR/tête
@@ -14003,6 +14021,7 @@ liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,101.42,EUR/tête
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,104.76,EUR/tête
 liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,104.7,EUR/tête
+liveAnimal,FR,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,90.18,EUR/tête
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.38,EUR/kg
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.36,EUR/kg
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.36,EUR/kg
@@ -14052,6 +14071,7 @@ liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.13,EUR/kg
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.13,EUR/kg
 liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.1,EUR/kg
+liveAnimal,FR,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.04,EUR/kg
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,1,2025-12-29,2026-01-04,4.93,EUR/kg
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,5,EUR/kg
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.07,EUR/kg
@@ -14101,6 +14121,7 @@ liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,3.9,EUR/kg
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,3.91,EUR/kg
 liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,3.89,EUR/kg
+liveAnimal,FR,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,3.88,EUR/kg
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.77,EUR/kg
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.82,EUR/kg
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.86,EUR/kg
@@ -14150,6 +14171,7 @@ liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.46,EUR/kg
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.44,EUR/kg
 liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.41,EUR/kg
+liveAnimal,FR,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.39,EUR/kg
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,559.64,EUR/tête
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,510.86,EUR/tête
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,566.99,EUR/tête
@@ -14199,6 +14221,7 @@ liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,530.67,EUR/tête
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,466.3,EUR/tête
 liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,504.47,EUR/tête
+liveAnimal,IE,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,483.21,EUR/tête
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,255.95,EUR/tête
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,223.68,EUR/tête
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,258.61,EUR/tête
@@ -14248,6 +14271,7 @@ liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,289.32,EUR/tête
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,277.27,EUR/tête
 liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,248.62,EUR/tête
+liveAnimal,IE,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,241.5,EUR/tête
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,1,2025-12-29,2026-01-04,3.79,EUR/kg
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,3.66,EUR/kg
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,3.68,EUR/kg
@@ -14297,6 +14321,7 @@ liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,3.41,EUR/kg
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,3.33,EUR/kg
 liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,3.41,EUR/kg
+liveAnimal,IE,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,3.39,EUR/kg
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,1,2025-12-29,2026-01-04,3.55,EUR/kg
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,3.68,EUR/kg
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,3.73,EUR/kg
@@ -14346,6 +14371,7 @@ liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,3.45,EUR/kg
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,3.43,EUR/kg
 liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,3.4,EUR/kg
+liveAnimal,IE,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,3.42,EUR/kg
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,1,2025-12-29,2026-01-04,4.23,EUR/kg
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,4.11,EUR/kg
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,4.31,EUR/kg
@@ -14395,6 +14421,7 @@ liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,3.97,EUR/kg
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,3.89,EUR/kg
 liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,3.91,EUR/kg
+liveAnimal,IE,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,3.97,EUR/kg
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,321.1,EUR/tête
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,318.6,EUR/tête
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,316.39,EUR/tête
@@ -14444,6 +14471,7 @@ liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,323.62,EUR/tête
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,323.61,EUR/tête
 liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,320.72,EUR/tête
+liveAnimal,IT,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,320.72,EUR/tête
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,218.7,EUR/tête
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,212.2,EUR/tête
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,206.1,EUR/tête
@@ -14493,6 +14521,7 @@ liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,217.26,EUR/tête
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,217.12,EUR/tête
 liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,214.08,EUR/tête
+liveAnimal,IT,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,214.08,EUR/tête
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.07,EUR/kg
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.07,EUR/kg
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.09,EUR/kg
@@ -14542,6 +14571,7 @@ liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,4
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.83,EUR/kg
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.81,EUR/kg
 liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.81,EUR/kg
+liveAnimal,IT,Yearling Female Store Cattle,Yearling Female Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.82,EUR/kg
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.82,EUR/kg
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.82,EUR/kg
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.94,EUR/kg
@@ -14591,6 +14621,7 @@ liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,46,20
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.83,EUR/kg
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.82,EUR/kg
 liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.81,EUR/kg
+liveAnimal,IT,Yearling Male Store Cattle,Yearling Male Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.81,EUR/kg
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,1,2025-12-29,2026-01-04,5.51,EUR/kg
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,2,2026-01-05,2026-01-11,5.51,EUR/kg
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,3,2026-01-12,2026-01-18,5.57,EUR/kg
@@ -14640,6 +14671,7 @@ liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,46,2026-11-09,2026-11
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,47,2026-11-16,2026-11-22,4.64,EUR/kg
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,48,2026-11-23,2026-11-29,4.61,EUR/kg
 liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,49,2026-11-30,2026-12-06,4.61,EUR/kg
+liveAnimal,IT,Young Store Cattle,Young Store Cattle,,,2026,50,2026-12-07,2026-12-13,4.62,EUR/kg
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,504,EUR/tête
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,519,EUR/tête
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,509,EUR/tête
@@ -14686,9 +14718,10 @@ liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,43,2026-10-19,2
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,44,2026-10-26,2026-11-01,433,EUR/tête
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,45,2026-11-02,2026-11-08,424,EUR/tête
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2026-11-15,413,EUR/tête
-liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,413,EUR/tête
+liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,411,EUR/tête
 liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,411,EUR/tête
-liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,411,EUR/tête
+liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,408,EUR/tête
+liveAnimal,NL,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,403,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,301,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,299,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,288,EUR/tête
@@ -14735,9 +14768,10 @@ liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,43,2026-10-19
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,44,2026-10-26,2026-11-01,251,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,45,2026-11-02,2026-11-08,245,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09,2026-11-15,238,EUR/tête
-liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,238,EUR/tête
+liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,235,EUR/tête
 liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,235,EUR/tête
-liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,235,EUR/tête
+liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,233,EUR/tête
+liveAnimal,NL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,230,EUR/tête
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,1,2025-12-29,2026-01-04,385.42,EUR/tête
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,2,2026-01-05,2026-01-11,361.24,EUR/tête
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,3,2026-01-12,2026-01-18,370.61,EUR/tête
@@ -14787,6 +14821,7 @@ liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,46,2026-11-09,2
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,47,2026-11-16,2026-11-22,506.06,EUR/tête
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,48,2026-11-23,2026-11-29,390.04,EUR/tête
 liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,49,2026-11-30,2026-12-06,390.04,EUR/tête
+liveAnimal,PL,Male Calves Beef Type,Male Calves Beef Type,,,2026,50,2026-12-07,2026-12-13,384.24,EUR/tête
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,1,2025-12-29,2026-01-04,293.57,EUR/tête
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,2,2026-01-05,2026-01-11,295.26,EUR/tête
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,3,2026-01-12,2026-01-18,302.04,EUR/tête
@@ -14836,6 +14871,7 @@ liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,46,2026-11-09
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,47,2026-11-16,2026-11-22,444.64,EUR/tête
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,48,2026-11-23,2026-11-29,347.87,EUR/tête
 liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,49,2026-11-30,2026-12-06,347.87,EUR/tête
+liveAnimal,PL,Male Calves Dairy Type,Male Calves Dairy Type,,,2026,50,2026-12-07,2026-12-13,351.9,EUR/tête
 pigmeat,BE,E,E,,,2026,1,2025-12-29,2026-01-04,1.4843,EUR/kg
 pigmeat,BE,E,E,,,2026,2,2026-01-05,2026-01-11,1.4871,EUR/kg
 pigmeat,BE,E,E,,,2026,3,2026-01-12,2026-01-18,1.3613,EUR/kg
@@ -16304,6 +16340,7 @@ sheepAndGoat,BE,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,9.947,EUR/
 sheepAndGoat,BE,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,9.814,EUR/kg
 sheepAndGoat,BE,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,9.989,EUR/kg
 sheepAndGoat,BE,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,9.92,EUR/kg
+sheepAndGoat,BE,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,9.92,EUR/kg
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,9.7678,EUR/kg
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,9.392,EUR/kg
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,9.4367,EUR/kg
@@ -16352,6 +16389,7 @@ sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,10.2585,EU
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,10.2215,EUR/kg
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,10.2215,EUR/kg
 sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,10.0583,EUR/kg
+sheepAndGoat,DE,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,9.8972,EUR/kg
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,10.338,EUR/kg
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,11.016,EUR/kg
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,10.715,EUR/kg
@@ -16401,6 +16439,7 @@ sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,12.105,EUR
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,12.442,EUR/kg
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,12.559,EUR/kg
 sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,12.708,EUR/kg
+sheepAndGoat,ES,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,12.87,EUR/kg
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,1,2025-12-29,2026-01-04,11.305,EUR/kg
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,2,2026-01-05,2026-01-11,12.044,EUR/kg
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,3,2026-01-12,2026-01-18,11.925,EUR/kg
@@ -16450,6 +16489,7 @@ sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,46,2026-11-09,2026-11-15,13.291,EUR
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,47,2026-11-16,2026-11-22,13.543,EUR/kg
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,48,2026-11-23,2026-11-29,13.756,EUR/kg
 sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,49,2026-11-30,2026-12-06,13.777,EUR/kg
+sheepAndGoat,ES,Light Lamb,Light Lamb,,,2026,50,2026-12-07,2026-12-13,13.854,EUR/kg
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,9.322,EUR/kg
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,9.5196,EUR/kg
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,9.4663,EUR/kg
@@ -16499,6 +16539,7 @@ sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,9.801,EUR/
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,10.1066,EUR/kg
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,10.1606,EUR/kg
 sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,10.2119,EUR/kg
+sheepAndGoat,EU,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,10.3681,EUR/kg
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,1,2025-12-29,2026-01-04,10.0342,EUR/kg
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,2,2026-01-05,2026-01-11,10.0038,EUR/kg
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,3,2026-01-12,2026-01-18,9.9586,EUR/kg
@@ -16548,6 +16589,7 @@ sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,46,2026-11-09,2026-11-15,11.3574,EU
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,47,2026-11-16,2026-11-22,11.345,EUR/kg
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,48,2026-11-23,2026-11-29,11.4378,EUR/kg
 sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,49,2026-11-30,2026-12-06,11.5585,EUR/kg
+sheepAndGoat,EU,Light Lamb,Light Lamb,,,2026,50,2026-12-07,2026-12-13,11.629,EUR/kg
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,9.96,EUR/kg
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,9.95,EUR/kg
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,9.95,EUR/kg
@@ -16597,6 +16639,7 @@ sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,9.77,EUR/k
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,9.9,EUR/kg
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,10.06,EUR/kg
 sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,10.14,EUR/kg
+sheepAndGoat,FR,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,10.28,EUR/kg
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,7.5087,EUR/kg
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,7.5736,EUR/kg
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,7.6057,EUR/kg
@@ -16646,6 +16689,7 @@ sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,7.9492,EUR
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,8.081,EUR/kg
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,8.17,EUR/kg
 sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,8.1876,EUR/kg
+sheepAndGoat,IE,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,8.1735,EUR/kg
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,9.46,EUR/kg
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,9.3,EUR/kg
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,3,2026-01-12,2026-01-18,9.13,EUR/kg
@@ -16695,6 +16739,7 @@ sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,8.18,EUR/k
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,8.31,EUR/kg
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,8.38,EUR/kg
 sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,8.49,EUR/kg
+sheepAndGoat,IT,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,8.68,EUR/kg
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,1,2025-12-29,2026-01-04,10.55,EUR/kg
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,2,2026-01-05,2026-01-11,9.55,EUR/kg
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,3,2026-01-12,2026-01-18,9.15,EUR/kg
@@ -16744,6 +16789,7 @@ sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,46,2026-11-09,2026-11-15,10.57,EUR/
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,47,2026-11-16,2026-11-22,10.57,EUR/kg
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,48,2026-11-23,2026-11-29,10.55,EUR/kg
 sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,49,2026-11-30,2026-12-06,10.89,EUR/kg
+sheepAndGoat,IT,Light Lamb,Light Lamb,,,2026,50,2026-12-07,2026-12-13,11.1,EUR/kg
 sheepAndGoat,NL,Heavy Lamb,Heavy Lamb,,,2026,9,2026-02-23,2026-03-01,10.02,EUR/kg
 sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,1,2025-12-29,2026-01-04,7.7162,EUR/kg
 sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,2,2026-01-05,2026-01-11,7.7162,EUR/kg
@@ -16793,6 +16839,7 @@ sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,46,2026-11-09,2026-11-15,7.9086,EUR
 sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,47,2026-11-16,2026-11-22,6.4044,EUR/kg
 sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,48,2026-11-23,2026-11-29,6.4596,EUR/kg
 sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,49,2026-11-30,2026-12-06,7.0263,EUR/kg
+sheepAndGoat,PL,Heavy Lamb,Heavy Lamb,,,2026,50,2026-12-07,2026-12-13,7.0263,EUR/kg
 sheepAndGoat,PL,Light Lamb,Light Lamb,,,2026,13,2026-03-23,2026-03-29,10.7878,EUR/kg
 sheepAndGoat,PL,Light Lamb,Light Lamb,,,2026,14,2026-03-30,2026-04-05,10.7878,EUR/kg
 sheepAndGoat,PL,Light Lamb,Light Lamb,,,2026,15,2026-04-06,2026-04-12,10.7878,EUR/kg

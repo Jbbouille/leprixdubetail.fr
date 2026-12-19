@@ -14992,3 +14992,78 @@ annee,semaine,mois,date_debut,date_fin,qualite,categorie,type,classe,unite,prix,
 2026,49,,2026-11-30,2026-12-06,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,P=,EUR/kg net,5.11,-0.06,COT-VRO-GBST_nationale-A26-S49.csv
 2026,49,,2026-11-30,2026-12-06,Standard,Vaches,Lait,P=,EUR/kg net,4.63,-0.06,COT-VRO-GBST_nationale-A26-S49.csv
 2026,49,,2026-11-30,2026-12-06,Standard,Vaches,Lait,P-,EUR/kg net,4.37,-0.07,COT-VRO-GBST_nationale-A26-S49.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,E,EUR/kg net,7.15,0.05,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,"Viande tous poids, toutes races",E,EUR/kg net,9.88,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,E,EUR/kg net,9.93,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Blonde/Parth. -10 ans +350Kg,E,EUR/kg net,9.89,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande Mixte Lait,E,EUR/kg net,10.11,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,E,EUR/kg net,10.1,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U+,EUR/kg net,6.66,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U+,EUR/kg net,7.02,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,U+,EUR/kg net,9.25,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Blonde/Parth. -10 ans +350Kg,U+,EUR/kg net,9.2,0.25,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,U+,EUR/kg net,9.2,0.64,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,U=,EUR/kg net,6.69,0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U=,EUR/kg net,6.65,0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U=,EUR/kg net,6.95,0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Taureaux,VML,U=,EUR/kg net,5.46,-0.05,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,"Viande tous poids, toutes races",U=,EUR/kg net,7.96,0.32,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,U=,EUR/kg net,8.1,0.49,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Blonde/Parth. -10 ans +350Kg,U=,EUR/kg net,8.59,0.1,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Charolaise -10 ans +350Kg,U=,EUR/kg net,7.39,0.33,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Limousine -10 ans +350Kg,U=,EUR/kg net,8.42,0.33,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande Mixte Lait,U=,EUR/kg net,7.98,0.27,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,U=,EUR/kg net,8.15,0.15,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,U-,EUR/kg net,6.61,0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Blonde/Parth.,U-,EUR/kg net,6.87,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,U-,EUR/kg net,7.25,0.12,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Blonde/Parth. -10 ans +350Kg,U-,EUR/kg net,8.2,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Charolaise -10 ans +350Kg,U-,EUR/kg net,6.83,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Limousine -10 ans +350Kg,U-,EUR/kg net,7.89,0.12,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,U-,EUR/kg net,7.51,0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R+,EUR/kg net,6.54,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Viande,R+,EUR/kg net,6.81,,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,R+,EUR/kg net,6.94,-0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Blonde/Parth. -10 ans +350Kg,R+,EUR/kg net,7.91,0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Charolaise -10 ans +350Kg,R+,EUR/kg net,6.75,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Limousine -10 ans +350Kg,R+,EUR/kg net,7.57,0.07,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,R+,EUR/kg net,7.11,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,R=,EUR/kg net,6.41,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R=,EUR/kg net,6.41,0,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Mixte,R=,EUR/kg net,5.91,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Taureaux,VML,R=,EUR/kg net,5.33,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Viande,R=,EUR/kg net,6.52,-0.15,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,"Viande tous poids, toutes races",R=,EUR/kg net,6.88,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,R=,EUR/kg net,6.79,0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Charolaise -10 ans +350Kg,R=,EUR/kg net,6.69,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande Mixte Lait,R=,EUR/kg net,6.89,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,R=,EUR/kg net,6.83,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Viande hors Bl/Parth.,R-,EUR/kg net,6.21,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Mixte,R-,EUR/kg net,5.92,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Viande,R-,EUR/kg net,6.39,-0.12,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Viande hors Bl/Parth. -10 a +350kg,R-,EUR/kg net,6.73,0.11,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Mixte,R-,EUR/kg net,5.4,-0.01,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande +350Kg,R-,EUR/kg net,6.49,-0.08,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Mixte,O+,EUR/kg net,5.75,-0.07,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Viande,O+,EUR/kg net,6.2,-0.16,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Mixte,O+,EUR/kg net,5.47,0.05,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Mixte,O+,EUR/kg net,5.35,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,O=,EUR/kg net,5.32,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Mixte,O=,EUR/kg net,5.71,0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Lait,O=,EUR/kg net,5.17,0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Mixte,O=,EUR/kg net,5.37,-0.06,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,"Viande tous poids, toutes races",O=,EUR/kg net,6.15,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Mixte,O=,EUR/kg net,5.3,-0.05,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Lait,O=,EUR/kg net,4.73,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Génisses,Viande Mixte Lait,O=,EUR/kg net,5.85,-0.07,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Lait,O-,EUR/kg net,5.12,-0.03,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Lait,O-,EUR/kg net,4.78,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Mixte,O-,EUR/kg net,5.13,-0.06,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Lait,O-,EUR/kg net,4.65,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 12 à 24 mois,Lait,P+,EUR/kg net,5.1,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Boeufs,Lait,P+,EUR/kg net,4.75,-0.04,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Mixte,P+,EUR/kg net,4.88,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Lait,P+,EUR/kg net,4.62,-0.05,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Jeunes bovins 8 à 24 mois,Viande Mixte Lait,P=,EUR/kg net,5.09,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Lait,P=,EUR/kg net,4.61,-0.02,COT-VRO-GBST_nationale-A26-S50.csv
+2026,50,,2026-12-07,2026-12-13,Standard,Vaches,Lait,P-,EUR/kg net,4.38,0.01,COT-VRO-GBST_nationale-A26-S50.csv
